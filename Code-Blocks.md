@@ -17,12 +17,12 @@ git --version
 
 ```bash
 cd C:\projets
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/LPROJET/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 cmake -S . -B build -G "CodeBlocks - MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
 ```
 
-(`g2` pour le groupe 2.) Selon la version de CMake, un avertissement indique que ce générateur est obsolète : il fonctionne quand même.
+(`g14b` pour le groupe G14B.) Selon la version de CMake, un avertissement indique que ce générateur est obsolète : il fonctionne quand même.
 
 ## 2. Ouvrir et compiler
 

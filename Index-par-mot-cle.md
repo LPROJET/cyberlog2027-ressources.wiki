@@ -87,88 +87,88 @@ Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les
 
 ## Groupe
 
-### G1
+### G23B
 
-- [Fiche de suivi du binôme Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b1.pdf)
-- [Fiche de suivi du binôme Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b2.pdf)
-- [Fiche de suivi du binôme Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b3.pdf)
-- [Guide de codage pas à pas Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b1.pdf)
-- [Guide de codage pas à pas Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b2.pdf)
-- [Guide de codage pas à pas Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b3.pdf)
-- [Guide du binôme Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b1.pdf)
-- [Guide du binôme Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b2.pdf)
-- [Guide du binôme Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b3.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b1.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b2.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b3.pdf)
+- [Guide de codage pas à pas Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b1.pdf)
+- [Guide de codage pas à pas Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b2.pdf)
+- [Guide de codage pas à pas Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b3.pdf)
+- [Guide du binôme Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b1.pdf)
+- [Guide du binôme Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b2.pdf)
+- [Guide du binôme Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b3.pdf)
 
-### G2
+### G14B
 
-- [Fiche de suivi du binôme Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b1.pdf)
-- [Fiche de suivi du binôme Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b2.pdf)
-- [Fiche de suivi du binôme Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b3.pdf)
-- [Fiche de suivi du binôme Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b4.pdf)
-- [Guide de codage pas à pas Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b1.pdf)
-- [Guide de codage pas à pas Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b2.pdf)
-- [Guide de codage pas à pas Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b3.pdf)
-- [Guide de codage pas à pas Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b4.pdf)
-- [Guide du binôme Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b1.pdf)
-- [Guide du binôme Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b2.pdf)
-- [Guide du binôme Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b3.pdf)
-- [Guide du binôme Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b4.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b1.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b2.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b3.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b4.pdf)
+- [Guide de codage pas à pas Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b1.pdf)
+- [Guide de codage pas à pas Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b2.pdf)
+- [Guide de codage pas à pas Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b3.pdf)
+- [Guide de codage pas à pas Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b4.pdf)
+- [Guide du binôme Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b1.pdf)
+- [Guide du binôme Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b2.pdf)
+- [Guide du binôme Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b3.pdf)
+- [Guide du binôme Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b4.pdf)
 
 ## Binôme
 
-### G1 B1
+### G23B B1
 
-- [Fiche de suivi du binôme Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b1.pdf)
-- [Guide de codage pas à pas Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b1.pdf)
-- [Guide du binôme Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b1.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b1.pdf)
+- [Guide de codage pas à pas Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b1.pdf)
+- [Guide du binôme Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b1.pdf)
 
-### G1 B2
+### G23B B2
 
-- [Fiche de suivi du binôme Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b2.pdf)
-- [Guide de codage pas à pas Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b2.pdf)
-- [Guide du binôme Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b2.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b2.pdf)
+- [Guide de codage pas à pas Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b2.pdf)
+- [Guide du binôme Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b2.pdf)
 
-### G1 B3
+### G23B B3
 
-- [Fiche de suivi du binôme Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b3.pdf)
-- [Guide de codage pas à pas Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b3.pdf)
-- [Guide du binôme Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b3.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b3.pdf)
+- [Guide de codage pas à pas Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b3.pdf)
+- [Guide du binôme Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b3.pdf)
 
-### G2 B1
+### G14B B1
 
-- [Fiche de suivi du binôme Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b1.pdf)
-- [Guide de codage pas à pas Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b1.pdf)
-- [Guide du binôme Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b1.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b1.pdf)
+- [Guide de codage pas à pas Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b1.pdf)
+- [Guide du binôme Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b1.pdf)
 
-### G2 B2
+### G14B B2
 
-- [Fiche de suivi du binôme Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b2.pdf)
-- [Guide de codage pas à pas Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b2.pdf)
-- [Guide du binôme Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b2.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b2.pdf)
+- [Guide de codage pas à pas Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b2.pdf)
+- [Guide du binôme Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b2.pdf)
 
-### G2 B3
+### G14B B3
 
-- [Fiche de suivi du binôme Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b3.pdf)
-- [Guide de codage pas à pas Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b3.pdf)
-- [Guide du binôme Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b3.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b3.pdf)
+- [Guide de codage pas à pas Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b3.pdf)
+- [Guide du binôme Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b3.pdf)
 
-### G2 B4
+### G14B B4
 
-- [Fiche de suivi du binôme Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b4.pdf)
-- [Guide de codage pas à pas Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b4.pdf)
-- [Guide du binôme Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b4.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b4.pdf)
+- [Guide de codage pas à pas Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b4.pdf)
+- [Guide du binôme Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b4.pdf)
 
 ## Type
 
 ### codage
 
-- [Guide de codage pas à pas Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b1.pdf)
-- [Guide de codage pas à pas Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b2.pdf)
-- [Guide de codage pas à pas Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g1-b3.pdf)
-- [Guide de codage pas à pas Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b1.pdf)
-- [Guide de codage pas à pas Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b2.pdf)
-- [Guide de codage pas à pas Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b3.pdf)
-- [Guide de codage pas à pas Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g2-b4.pdf)
+- [Guide de codage pas à pas Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b1.pdf)
+- [Guide de codage pas à pas Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b2.pdf)
+- [Guide de codage pas à pas Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g23b-b3.pdf)
+- [Guide de codage pas à pas Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b1.pdf)
+- [Guide de codage pas à pas Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b2.pdf)
+- [Guide de codage pas à pas Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b3.pdf)
+- [Guide de codage pas à pas Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/03-guides-codage/codage-g14b-b4.pdf)
 
 ### cours
 
@@ -217,13 +217,13 @@ Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les
 - [Guide : écrire des tests (et les réutiliser dans un autre projet)](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/guides/guide-ecrire-des-tests.pdf)
 - [Guide de référence Git et GitHub : mini-projet Cyber (CyberLog 2027)](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/04-cours/guide-git-reference.pdf)
 - [Guide des séances (version étudiante) : 6 séances de 2 h, 2 sprints](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/04-cours/guide-seances-etudiant.pdf)
-- [Guide du binôme Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b1.pdf)
-- [Guide du binôme Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b2.pdf)
-- [Guide du binôme Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g1-b3.pdf)
-- [Guide du binôme Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b1.pdf)
-- [Guide du binôme Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b2.pdf)
-- [Guide du binôme Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b3.pdf)
-- [Guide du binôme Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g2-b4.pdf)
+- [Guide du binôme Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b1.pdf)
+- [Guide du binôme Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b2.pdf)
+- [Guide du binôme Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g23b-b3.pdf)
+- [Guide du binôme Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b1.pdf)
+- [Guide du binôme Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b2.pdf)
+- [Guide du binôme Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b3.pdf)
+- [Guide du binôme Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/guide-g14b-b4.pdf)
 - [Guide détaillé : Git et GitHub pas à pas](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/04-cours/guide-git-github.pdf)
 - [Guide détaillé : l'intégration continue (CI) avec GitHub Actions](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/04-cours/guide-integration-continue.pdf)
 
@@ -297,13 +297,13 @@ Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les
 
 ### suivi
 
-- [Fiche de suivi du binôme Groupe 1, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b1.pdf)
-- [Fiche de suivi du binôme Groupe 1, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b2.pdf)
-- [Fiche de suivi du binôme Groupe 1, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g1-b3.pdf)
-- [Fiche de suivi du binôme Groupe 2, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b1.pdf)
-- [Fiche de suivi du binôme Groupe 2, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b2.pdf)
-- [Fiche de suivi du binôme Groupe 2, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b3.pdf)
-- [Fiche de suivi du binôme Groupe 2, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g2-b4.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b1.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b2.pdf)
+- [Fiche de suivi du binôme Groupe G23B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g23b-b3.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B1](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b1.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B2](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b2.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B3](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b3.pdf)
+- [Fiche de suivi du binôme Groupe G14B, B4](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/02-guides-binomes/suivi-g14b-b4.pdf)
 
 ### séance
 

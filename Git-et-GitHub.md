@@ -1,6 +1,6 @@
 > Source : Git et GitHub : commandes à copier. Version PDF et Word dans le [dépôt](https://github.com/LPROJET/cyberlog2027-ressources/blob/main/04-cours/2027-07-memo-github-commandes-etudiant.pdf).
 
-*Mini-projet Cyber (CyberLog 2027) · remplace `g1` par `g2` si vous êtes dans le groupe 2, `us-NN-sujet` par le nom de votre story (par exemple `us-03-force-brute`), `NN` par son numéro. Tout Git se fait **en console** ; Visual Studio sert à compiler et déboguer.*
+*Mini-projet Cyber (CyberLog 2027) · remplace `g23b` par `g14b` si vous êtes dans le groupe G14B, `us-NN-sujet` par le nom de votre story (par exemple `us-03-force-brute`), `NN` par son numéro. Tout Git se fait **en console** ; Visual Studio sert à compiler et déboguer.*
 
 ## 1. Première fois : le poste et le dépôt
 
@@ -12,13 +12,13 @@ git config --global user.email "prenom.nom@exemple.fr"
 git config --global core.autocrlf true
 ```
 
-Le dépôt de votre groupe (`cyberlog2027-g1` ou `cyberlog2027-g2`) est **créé par l'enseignante** avant le 5/01, avec toutes les branches (`fourni/`, `bonus/`, `depart-seance-…`). Vous recevez une **invitation GitHub par e-mail** : acceptez-la, puis clonez le dépôt. Personne ne recrée le dépôt.
+Le dépôt de votre groupe (`cyberlog2027-g23b` ou `cyberlog2027-g14b`) est **créé par l'enseignante** avant le 5/01, avec toutes les branches (`fourni/`, `bonus/`, `depart-seance-…`). Vous recevez une **invitation GitHub par e-mail** : acceptez-la, puis clonez le dépôt. Personne ne recrée le dépôt.
 
 **Chacun** clone (une seule fois) :
 
 ```bash
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/LPROJET/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 git status
 git branch -r
 ```

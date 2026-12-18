@@ -63,10 +63,10 @@ L'enseignante a publié la branche `bonus/docker-depart` dans le dépôt de ton 
 
 ```bash
 git fetch origin
-git switch -c feature/docker-g1-b2 origin/bonus/docker-depart
+git switch -c feature/docker-g23b-b2 origin/bonus/docker-depart
 ```
 
-Remplace `g1-b2` par **ton** groupe et **ton** binôme : deux binômes ne doivent pas utiliser le même nom de branche. Vérifie :
+Remplace `g23b-b2` par **ton** groupe et **ton** binôme : deux binômes ne doivent pas utiliser le même nom de branche. Vérifie :
 
 ```bash
 git status

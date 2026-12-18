@@ -46,7 +46,7 @@ Un **gestionnaire de versions** enregistre l'historique de tous les fichiers d'u
 
 ![Gestion de versions locale, puis distribuée avec Git et GitHub](images/git-local-distribue.png)
 
-**Lire le schéma.** À gauche, toutes les versions sont rangées sur un seul disque : s'il tombe en panne, tout est perdu, et on ne peut pas travailler à plusieurs. À droite, avec Git, **chaque binôme possède une copie complète de l'historique**, et GitHub (`cyberlog2027-g1` ou `-g2`) sert de point de rendez-vous : si un poste casse, l'historique existe encore ailleurs.
+**Lire le schéma.** À gauche, toutes les versions sont rangées sur un seul disque : s'il tombe en panne, tout est perdu, et on ne peut pas travailler à plusieurs. À droite, avec Git, **chaque binôme possède une copie complète de l'historique**, et GitHub (`cyberlog2027-g23b` ou `-g14b`) sert de point de rendez-vous : si un poste casse, l'historique existe encore ailleurs.
 
 *Pro Git : chapitre 1, section « À propos de la gestion de version ».*
 
@@ -77,7 +77,7 @@ Git fonctionne sans GitHub ; GitHub ne fonctionne pas sans Git. Il existe d'autr
 | Commande | Rôle | Exemple dans CyberLog |
 |---|---|---|
 | `git config --global user.name "Nom"` | se présenter une fois pour toutes (avec `user.email`) | votre vrai nom, votre e-mail GitHub |
-| `git clone URL` | copier le dépôt de votre groupe, la première fois | `git clone https://github.com/LPROJET/cyberlog2027-g1.git` |
+| `git clone URL` | copier le dépôt de votre groupe, la première fois | `git clone https://github.com/LPROJET/cyberlog2027-g23b.git` |
 | `git status` | voir l'état des fichiers | avant chaque `add` et chaque `commit` |
 | `git add fichier` | mettre un fichier dans l'index | `git add src/forcebrute.cpp` |
 | `git commit -m "message"` | enregistrer une version | `git commit -m "feat: détecte la force brute (US-03)"` |

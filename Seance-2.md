@@ -14,5 +14,5 @@
 
 ## Dépôts du groupe
 
-- [Groupe 1](https://github.com/LPROJET/cyberlog2027-g1) · [Groupe 2](https://github.com/LPROJET/cyberlog2027-g2)
+- [Groupe G23B](https://github.com/LPROJET/cyberlog2027-g23b) · [Groupe G14B](https://github.com/LPROJET/cyberlog2027-g14b)
 - [Kanban de la séance : dossier 09-kanban du dépôt](https://github.com/LPROJET/cyberlog2027-ressources/tree/main/09-kanban)
